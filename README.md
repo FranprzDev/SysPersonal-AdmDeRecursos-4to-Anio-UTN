@@ -1,6 +1,6 @@
 # SysPersonal
 
-Sistema de Gestión de Personal  
+Sistema de Gestión de Personal — Trabajo Final Integrador de la materia **Administración de Recursos** (4to año, Ing. en Sistemas, UTN-FRT).
 Universidad Tecnológica Nacional - Facultad Regional Tucumán
 
 ## Descripción
@@ -72,8 +72,8 @@ Sistema web completo para la gestión integral de recursos humanos, desarrollado
 ### 1. Clonar el repositorio
 
 \`\`\`bash
-git clone <url-del-repositorio>
-cd tfi-gestion-personal
+git clone https://github.com/FranprzDev/SysPersonal-AdmDeRecursos-4to-Anio-UTN.git
+cd SysPersonal-AdmDeRecursos-4to-Anio-UTN
 \`\`\`
 
 ### 2. Instalar dependencias
